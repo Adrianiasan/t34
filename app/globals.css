@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f3efe4;
+  --bg-raised: #ffffff;
+  --ink: #211f18;
+  --ink-soft: #55503f;
+  --olive: #454a2e;
+  --olive-deep: #2c3020;
+  --bronze: #a9702f;
+  --bronze-soft: #c99a56;
+  --brick: #7a2a20;
+  --line: #d8cfb8;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-raised: var(--bg-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-olive: var(--olive);
+  --color-olive-deep: var(--olive-deep);
+  --color-bronze: var(--bronze);
+  --color-bronze-soft: var(--bronze-soft);
+  --color-brick: var(--brick);
+  --color-line: var(--line);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15160f;
+    --bg-raised: #1c1d14;
+    --ink: #ece6d6;
+    --ink-soft: #b3ab93;
+    --olive: #8a9463;
+    --olive-deep: #6d7850;
+    --bronze: #d3a35c;
+    --bronze-soft: #e3bf82;
+    --brick: #c1594a;
+    --line: #35341f;
+  }
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), Arial, sans-serif;
+  background-image:
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--ink) 6%, transparent) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}

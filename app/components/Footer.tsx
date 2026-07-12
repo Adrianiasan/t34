@@ -23,6 +23,17 @@ export function Footer() {
           , на основе конкурсной краеведческой работы Д. Куюжуклу (2021).
           Рейтинг и категория места — по данным Google Карт на дату публикации.
         </p>
+        <p className="mt-4 text-xs text-[#dcd4bc]/70">
+          made by{" "}
+          <a
+            href="https://cv-eight-sooty-91.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline decoration-bronze-soft/60 underline-offset-2 hover:text-[#f3efe4]"
+          >
+            scarletwond
+          </a>
+        </p>
       </div>
     </footer>
   );
